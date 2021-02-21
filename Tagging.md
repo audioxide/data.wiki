@@ -78,7 +78,6 @@ The raw listing of tags can be viewed at [https://audioxide.com/api/tags.json](h
 ### Album descriptor
 
 * [DECADE OF RELEASE]
-* [SCORE]
 * concept album
 * double album
 * 27 plus club
