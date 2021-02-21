@@ -20,76 +20,73 @@ The raw listing of tags can be viewed at [https://audioxide.com/api/tags.json](h
 
 ### Genre tags
 
-* 2 tone
-* acoustic
-* alternative metal
-* alternative rock
-* ambient
-* art pop
-* art rock
-* avant garde
-* barbershop
-* big beat
-* blues
-* britpop
-* chamber pop
-* contemporary r&b
-* country
-* disco
-* downtempo
-* edm
-* electronic
-* experimental 
-* experimental hip hop
-* folk
-* funk
-* grime
-* grunge 
-* hip hop
-* idm
-* indie
-* industrial
-* jazz
-* jazz fusion
-* lounge pop
-* mathcore
-* metal
-* new wave
-* noise rock
-* nu metal
-* pop
-* pop rock
-* post punk
-* progressive rock
-* psychedelia
-* punk
-* reggae
-* rhythm and blues
-* rock
-* shoegaze
-* ska
-* soul
-* space rock
-* stoner rock
-* surf rock
-* synth pop
-* trip hop
+* `2 tone`
+* `acoustic`
+* `alternative metal`
+* `alternative rock`
+* `ambient`
+* `art pop`
+* `art rock`
+* `avant garde`
+* `barbershop`
+* `big beat`
+* `blues`
+* `britpop`
+* `chamber pop`
+* `contemporary r&b`
+* `country`
+* `disco`
+* `downtempo`
+* `edm`
+* `electronic`
+* `experimental `
+* `experimental hip hop`
+* `folk`
+* `funk`
+* `grime`
+* `grunge `
+* `hip hop`
+* `idm`
+* `indie`
+* `industrial`
+* `jazz`
+* `jazz fusion`
+* `lounge pop`
+* `mathcore`
+* `metal`
+* `new wave`
+* `noise rock`
+* `nu metal`
+* `pop`
+* `pop rock`
+* `post punk`
+* `progressive rock`
+* `psychedelia`
+* `punk`
+* `reggae`
+* `rhythm and blues`
+* `rock`
+* `shoegaze`
+* `ska`
+* `soul`
+* `space rock`
+* `stoner rock`
+* `surf rock`
+* `synth pop`
+* `trip hop`
 
-### Album descriptor
+### Album descriptor tags
 
-* [DECADE OF RELEASE, e.g., ```2020s```]
-* concept album
-* double album
-* 27 plus club
+* Decade of release, e.g., `2020s`
+* `concept album`
+* `double album`
+* `27 plus club`
 
-### Topic or series
+### Topic and series tags
 
-* stewart lee
-* spotify
-* music industry
-* fallout
-* the music of games
-* the legend of zelda
-* audiobooks
-* rankings
-* year end lists
+* `spotify`
+* `music industry`
+* `the music of games`
+* `audiobooks`
+* `rankings`
+* `year end lists`
