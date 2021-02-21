@@ -1,0 +1,18 @@
+Our reviews sometimes feature album artwork credits, which provide information about who designed the cover art and what the story behind it is. These usually comprise of a few sentences and a link to a source. This is an optional part of reviews and remains a work in progress.
+
+### Format
+
+There are two values needed for this in review files, one of which is optional. ```artworkCredit``` is for the story, ```artworkCreditSource``` is for the source. 
+
+The _Audioxide_ website generates the opening section of the artwork credit. This is a workaround to allow for italics on the album name. This means the ```artworkCredit``` value starts by finishing a sentence. For example:
+
+On a review of _Pet Sounds_ by The Beach Boys, the website automatically generates: 'The album artwork of _Pet Sounds_ by The Beach Boys'. The review file only requires the following:
+
+```
+artworkCredit: features a photograph of the band taken by George Jerman at San Diego Zoo. The band members weren't exactly well behaved during the shoot and were banned for life as a result. The typeface used is Cooper Black.
+artworkCreditSource: https://time.com/4325553/pet-sounds-beach-boys-50/
+```
+This allows the site to spit out the complete sentence, 'The album artwork of _Pet Sounds_ by The Beach Boys features a photograph of the band taken by George Jerman at San Diego Zoo. The band members weren't exactly well behaved during the shoot and were banned for life as a result. The typeface used is Cooper Black.' Smashing. 
+
+Providing a source is optional but highly encouraged. Not having one is only ok if a) the album doesn't exist, or b) we found out the information ourselves and are in fact the main source. 
+
