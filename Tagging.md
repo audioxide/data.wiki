@@ -1,6 +1,6 @@
 ## Rules and logic
 
-Tags are currently used on **reviews, articles, interviews, listening parties,** and _**Funnyfarm**_ entries. They are fully lowercase and punctuation-free. Tags for abbreviations do not include spaces.
+Tags are currently used on **reviews, articles, interviews, listening parties,** and _**Funnyfarm**_ entries. They are fully lowercase and punctuation-free (the only exception currently being `contemporary r&b`). Tags for abbreviations do not include spaces.
 
 **For example:**
 
