@@ -2,7 +2,7 @@ Our reviews sometimes feature album artwork credits, which provide information a
 
 Here is one in the wild:
 
-![An Audioxide album artwork credit in the wild](https://audioxide-wiki.neocities.org/Images/album-artwork-credit.png)
+![Example of an Audioxide album artwork credit on their review of 'Abbey Road' by the Beatles](https://audioxide-wiki.neocities.org/Images/album-artwork-credit-example.png)
 
 There are two values needed for this in review files, one of which is optional. ```artworkCredit``` is for the story, ```artworkCreditSource``` is for the source. 
 
