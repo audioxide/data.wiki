@@ -3,6 +3,7 @@
 **General**
 
 - [Image file conventions](https://github.com/audioxide/data/wiki/Image-file-conventions)
+- [Embedding YouTube videos](https://github.com/audioxide/data/wiki/Embedding-YouTube-videos)
 - [Tagging](https://github.com/audioxide/data/wiki/Tagging)
 
 **Reviews**
