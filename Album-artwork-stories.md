@@ -16,5 +16,5 @@ artworkCreditSource: https://time.com/4325553/pet-sounds-beach-boys-50/
 ```
 This allows the site to spit out the complete sentence, 'The album artwork of _Pet Sounds_ by The Beach Boys features a photograph of the band taken by George Jerman at San Diego Zoo. The band members weren't exactly well behaved during the shoot and were banned for life as a result. The typeface used is Cooper Black.' Smashing. 
 
-Providing a source is optional but highly encouraged. Not having one is only ok if a) the album doesn't exist, or b) we found out the information ourselves and are in fact the main source. 
+Providing a source is optional but highly encouraged. Not having one is only ok if **a)** the album doesn't exist (e.g. _Meet The Be Sharps_ by The Be Sharps), or **b)** we found out the information ourselves and are in fact the main source. 
 
