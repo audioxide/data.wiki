@@ -24,4 +24,6 @@ Article featured image files should be:
 * JPG format
 * Compressed at [TinyJPG](https://tinyjpg.com/) or some such place
 
+There is not a strict naming convention for featured images. It could be the slug of the article or something more descriptive of the content of the image itself. Do what seems most sensible in the moment. 
+
 Though not strictly necessary it's generally best for the focal point of the image to be in the middle third. This is because on related post listings featured images are square, so the sides of article featured images are cropped out.
