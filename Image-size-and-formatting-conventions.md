@@ -6,7 +6,7 @@ All album cover files are stores in the `/data/images/album-artwork` folder. Thi
 
 Album artwork image files should be:
 
-* 1000 by 1000px
+* 1000px by 1000px
 * JPG format
 * Compressed at [TinyJPG](https://tinyjpg.com/) or some such place
 
