@@ -4,7 +4,7 @@ Here is one in the wild:
 
 ![Example of an Audioxide album artwork credit on their review of 'Abbey Road' by the Beatles](https://audioxide-wiki.neocities.org/Images/album-artwork-credit-example.png)
 
-There are two values needed for this in review files, one of which is optional. ```artworkCredit``` is for the story, ```artworkCreditSource``` is for the source. 
+There are two values needed for this in review files. ```artworkCredit``` is for the story, ```artworkCreditSource``` is for the source. The latter is optional.
 
 The _Audioxide_ website generates the opening section of the artwork credit. This is a workaround to allow for italics on the album name. This means the ```artworkCredit``` value starts by finishing a sentence. For example, on the review of _Abbey Road_ by The Beatles shown above, the website uses the `albumName` and `artistName` values to generate 'The album artwork of _Abbey Road_ by The Beatles'. The credit therefore only requires the following:
 
