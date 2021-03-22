@@ -1,10 +1,10 @@
 # Home
 
-## General
+### General
 
 - Image file conventions
 
-## Reviews
+### Reviews
 
 - Album artwork stories
 - Colour palettes 
