@@ -6,7 +6,7 @@ Our reviews sometimes feature album artwork credits, which provide information a
 
 There are two values needed for this in review files, one of which is optional. ```artworkCredit``` is for the story, ```artworkCreditSource``` is for the source. 
 
-The _Audioxide_ website generates the opening section of the artwork credit. This is a workaround to allow for italics on the album name. This means the ```artworkCredit``` value starts by finishing a sentence. For example, on above review of _Abbey Road_ by The Beatles, the website uses the `albumName` and `artistName` values to generate 'The album artwork of _Abbey Road_ by The Beatles'. Therefore the credit only requires the following:
+The _Audioxide_ website generates the opening section of the artwork credit. This is a workaround to allow for italics on the album name. This means the ```artworkCredit``` value starts by finishing a sentence. For example, on the review of _Abbey Road_ by The Beatles shown above, the website uses the `albumName` and `artistName` values to generate 'The album artwork of _Abbey Road_ by The Beatles'. The credit therefore only requires the following:
 
 ```
 artworkCredit: was designed by English art director John Kosh and features a photograph taken by Iain Macmillan. Inspired by a Paul McCartney sketch, the shot was one of six from a ten-minute window in which Macmillan balanced on a stepladder in the middle of Abbey Road while a policeman held up traffic behind him.
@@ -14,7 +14,7 @@ artworkCreditSource: https://www.beatlesbible.com/1969/08/08/the-abbey-road-cove
 ```
 This allows the site to spit out the complete sentence: 
 
-> The album artwork of _Pet Sounds_ by The Beach Boys features a photograph of the band taken by George Jerman at San Diego Zoo. The band members weren't exactly well behaved during the shoot and were banned for life as a result. The typeface used is Cooper Black.
+> The album artwork of _Abbey Road_ by The Beatles was designed by English art director John Kosh and features a photograph taken by Iain Macmillan. Inspired by a Paul McCartney sketch, the shot was one of six from a ten-minute window in which Macmillan balanced on a stepladder in the middle of Abbey Road while a policeman held up traffic behind him.
 
 Providing a link to a reputable source via `artworkCreditSource` is optional but highly encouraged. Not having one is only ok if **a)** the album doesn't exist (e.g. _Meet The Be Sharps_ by The Be Sharps), or **b)** we found out the information ourselves and are in fact the main source. 
 
