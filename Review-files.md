@@ -1,7 +1,3 @@
-## Layout
-
-### Data
-
 Files are made up of multiple [YAML and Markdown files](https://learn-the-web.algonquindesign.ca/topics/markdown-yaml-cheat-sheet/). Sections are divided by a new line with three dashes (i.e. `---`).
 
 1. The first section of any file contains metadata about the post/author/entity the file describes.
