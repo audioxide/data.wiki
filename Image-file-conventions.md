@@ -16,7 +16,7 @@ The file name format goes ```album-name-artist-name.jpg```. For example, the alb
 
 ## Article featured images
 
-All articles have a featured image. They may or may not be shown on the article itself but will always appear on the homepage, section directories (e.g. audioxide.com/articles), and tag listings. 
+All articles have a featured image. They may or may not be shown on the article itself but will always appear on the homepage, section directories (e.g. audioxide.com/articles), and tag listings. These files are stored in the `/data/images/article-images` folder.
 
 Article featured image files should be:
 
