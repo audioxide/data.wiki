@@ -1,4 +1,4 @@
-## [Home](https://github.com/audioxide/data/wiki)
+### [Home](https://github.com/audioxide/data/wiki)
 
 **General**
 
@@ -7,5 +7,5 @@
 
 **Reviews**
 
-- [Album artwork stories](https://github.com/audioxide/data/wiki/Album-artwork-stories)
-- Colour palettes 
+- [Artwork stories](https://github.com/audioxide/data/wiki/Album-artwork-stories)
+- [Colour palettes](https://github.com/audioxide/data/wiki/Review-colour-palettes) 
