@@ -12,7 +12,7 @@ The _Audioxide_ website generates the opening section of the artwork credit. Thi
 artworkCredit: was designed by English art director John Kosh and features a photograph taken by Iain Macmillan. Inspired by a Paul McCartney sketch, the shot was one of six from a ten-minute window in which Macmillan balanced on a stepladder in the middle of Abbey Road while a policeman held up traffic behind him.
 artworkCreditSource: https://www.beatlesbible.com/1969/08/08/the-abbey-road-cover-photography-session/
 ```
-This allows the site to spit out the complete sentence: 
+This allows the site to present the complete credit: 
 
 > The album artwork of _Abbey Road_ by The Beatles was designed by English art director John Kosh and features a photograph taken by Iain Macmillan. Inspired by a Paul McCartney sketch, the shot was one of six from a ten-minute window in which Macmillan balanced on a stepladder in the middle of Abbey Road while a policeman held up traffic behind him.
 
