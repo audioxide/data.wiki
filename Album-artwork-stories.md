@@ -1,8 +1,8 @@
-Our reviews sometimes feature album artwork credits, which provide information about who designed the cover art and what the story behind it is. These usually comprise of a few sentences and a link to a source. This is an optional part of reviews and remains a work in progress. Here's one in the wild.
+Our reviews sometimes feature album artwork credits, which provide information about who designed the cover art and what the story behind it is. These usually comprise of a few sentences and a link to a source. This is an optional part of reviews and remains a work in progress. 
+
+Here is one in the wild:
 
 ![An Audioxide album artwork credit in the wild](https://audioxide-wiki.neocities.org/Images/album-artwork-credit.png)
-
-### Format
 
 There are two values needed for this in review files, one of which is optional. ```artworkCredit``` is for the story, ```artworkCreditSource``` is for the source. 
 
