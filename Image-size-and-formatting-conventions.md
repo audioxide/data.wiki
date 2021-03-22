@@ -1,0 +1,27 @@
+Rules here aren't strictly necessary as the website processes images anyway, but the following dimensions give a nice crisp baseline.
+
+## Album artwork
+
+All album cover files are stores in the `/data/images/album-artwork` folder. This is the case regardless of whether they're used in reviews, articles, or any other type of content. Album artwork goes in the album artwork folder. 
+
+Album artwork image files should be:
+
+* 1000 by 1000px
+* JPG format
+* Compressed at [TinyJPG](https://tinyjpg.com/) or some such place
+
+This keeps the images sharp and the file sizes modest. All album artwork goes in the ```/album-artwork/``` folder of the _Audioxide_ data repository regardless of whether they appear in reviews, articles, or any other type of content.
+
+The file name format goes ```album-name-artist-name.jpg```. For example, the album artwork file of _The Downward Spiral_ by Nine Inch Nails is ```the-downward-spiral-nine-inch-nails.jpg```. This is handy both for tidiness and finding files for other purposes (social media, newsletters, and so on).
+
+## Article featured images
+
+All articles have a featured image. They may or may not be shown on the article itself but will always appear on the homepage, section directories (e.g. audioxide.com/articles), and tag listings. 
+
+Article featured image files should be:
+
+* 1500px wide by 1000px high
+* JPG format
+* Compressed at [TinyJPG](https://tinyjpg.com/) or some such place
+
+Though not strictly necessary it's generally best for the focal point of the image to be in the middle third. This is because on related post listings featured images are square, so the sides of article featured images are cropped out.
