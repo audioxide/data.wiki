@@ -8,5 +8,6 @@
 
 **Reviews**
 
+- [Review files](https://github.com/audioxide/data/wiki/Review-files)
 - [Artwork stories](https://github.com/audioxide/data/wiki/Album-artwork-stories)
 - [Colour palettes](https://github.com/audioxide/data/wiki/Review-colour-palettes) 
