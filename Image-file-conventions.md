@@ -2,7 +2,7 @@ Rules here aren't strictly necessary as the website processes images anyway, but
 
 ## Album artwork
 
-All album cover files are stores in the `/data/images/album-artwork` folder. This is the case regardless of whether they're used in reviews, articles, or any other type of content. Album artwork goes in the album artwork folder. 
+All album cover files are stores in the [/data/images/album-artwork](https://github.com/audioxide/data/tree/main/data/images/album-artwork) folder. This is the case regardless of whether they're used in reviews, articles, or any other type of content. Album artwork goes in the album artwork folder. 
 
 Album artwork image files should be:
 
