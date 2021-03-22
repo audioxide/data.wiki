@@ -6,11 +6,11 @@ Our reviews sometimes feature album artwork credits, which provide information a
 
 There are two values needed for this in review files, one of which is optional. ```artworkCredit``` is for the story, ```artworkCreditSource``` is for the source. 
 
-The _Audioxide_ website generates the opening section of the artwork credit. This is a workaround to allow for italics on the album name. This means the ```artworkCredit``` value starts by finishing a sentence. For example, on our review of _Pet Sounds_ by The Beach Boys, the website uses the `albumName` and `artistName` values to generate 'The album artwork of _Pet Sounds_ by The Beach Boys'. Therefore the credit only requires the following:
+The _Audioxide_ website generates the opening section of the artwork credit. This is a workaround to allow for italics on the album name. This means the ```artworkCredit``` value starts by finishing a sentence. For example, on above review of _Abbey Road_ by The Beatles, the website uses the `albumName` and `artistName` values to generate 'The album artwork of _Abbey Road_ by The Beatles'. Therefore the credit only requires the following:
 
 ```
-artworkCredit: features a photograph of the band taken by George Jerman at San Diego Zoo. The band members weren't exactly well behaved during the shoot and were banned for life as a result. The typeface used is Cooper Black.
-artworkCreditSource: https://time.com/4325553/pet-sounds-beach-boys-50/
+artworkCredit: was designed by English art director John Kosh and features a photograph taken by Iain Macmillan. Inspired by a Paul McCartney sketch, the shot was one of six from a ten-minute window in which Macmillan balanced on a stepladder in the middle of Abbey Road while a policeman held up traffic behind him.
+artworkCreditSource: https://www.beatlesbible.com/1969/08/08/the-abbey-road-cover-photography-session/
 ```
 This allows the site to spit out the complete sentence: 
 
