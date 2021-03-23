@@ -1,4 +1,4 @@
-Author files are currently simple, they contain a required `name` property and an optional set of `links`. The `name` property is the author's full name. The `forename` property is there, um, forename.
+Author files are currently simple, they contain a required `name` property, a `forename` property, and an optional set of `links`. The `name` property is the author's full name. The `forename` property is their, erm, forename.
 
 ##### Author links
 
@@ -17,12 +17,13 @@ All other links will be treated as plain URLs, although specifying `website` wil
 
 ```yaml
 ---
-name: John Doe      # This will be used as a display name for this author
-forename: John      # This will be used to head individual summaries on reviews
-links:          # A key-value store of links attached to this author
+name: John Doe                      # This will be used as a display name for this author
+forename: John                      # This will be used to head individual summaries on album reviews
+links:                              # A key-value store of links attached to this author
   twitter: sometwitterhandle        # Note that the @ character should NOT be included
   facebook: somefacebookhandle
   instagram: someinstagramhandle
+  github: somegithubhandle
   email: user@example.com           # Note that mailto: should NOT be included
   website: https://www.example.com  # Note the full URL, including "https://" is included
   default: twitter                  # Relates to a key specified above; used under author names in posts
