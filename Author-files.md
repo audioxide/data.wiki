@@ -28,4 +28,4 @@ links:                              # A key-value store of links attached to thi
   website: https://www.example.com  # Note the full URL, including "https://" is included
   default: twitter                  # Relates to a key specified above; used under author names in posts
 ```
-Authors must have a GitHub link to be able to use the content dropbox. 
+Authors must have a GitHub link to be able to use [the content dropbox](https://editor.audioxide.com). 
