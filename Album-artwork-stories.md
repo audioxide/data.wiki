@@ -8,7 +8,7 @@ There are two values needed for this in review files. ```artworkCredit``` is for
 
 The _Audioxide_ website generates the opening section of the artwork credit. This is a workaround to allow for italics on the album name. This means the ```artworkCredit``` value starts by finishing a sentence. For example, on the review of _Abbey Road_ by The Beatles shown above, the website uses the `albumName` and `artistName` values to generate 'The album artwork of _Abbey Road_ by The Beatles'. The credit therefore only requires the following:
 
-```
+```yaml
 artworkCredit: was designed by English art director John Kosh and features a photograph taken by Iain Macmillan. Inspired by a Paul McCartney sketch, the shot was one of six from a ten-minute window in which Macmillan balanced on a stepladder in the middle of Abbey Road while a policeman held up traffic behind him.
 artworkCreditSource: https://www.beatlesbible.com/1969/08/08/the-abbey-road-cover-photography-session/
 ```
