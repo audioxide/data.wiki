@@ -1,6 +1,6 @@
 Our reviews sometimes feature album artwork credits, which provide information about who designed the cover art and what the story behind it is. These usually comprise of a few sentences and a link to a source. This is an optional part of reviews and remains a work in progress. 
 
-Here is one in the wild:
+Here is an album artwork credit in the wild:
 
 ![Example of an Audioxide album artwork credit on their review of 'Abbey Road' by the Beatles](https://audioxide-wiki.neocities.org/Images/album-artwork-credit-example.png)
 
