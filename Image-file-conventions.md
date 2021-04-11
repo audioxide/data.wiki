@@ -1,6 +1,6 @@
 During generation, images are regenerated at multiple sizes and aspect ratios to allow for performant and flexible display in the site. These sizes are determined by the `./data/images/sizes.json` file. This file provides a name for a size, and specifies width (or `w`) and, optionally, height (or `h`). If no height is specified, the same value as width is used.
 
-Files will only be reduced and cropped and will not be enlarged if they are smaller than the size specified. With this in mind image files follow certain conventions to ensure a good starting point. These aren't strictly necessary but the following dimensions give a nice crisp baseline.
+Files will only be reduced and cropped and will not be enlarged if they are smaller than the size specified. With this in mind image files follow certain conventions to ensure a good starting point. These conventions aren't strictly necessary but the dimensions do give a nice crisp baseline.
 
 ## Album artwork
 
