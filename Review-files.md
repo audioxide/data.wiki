@@ -3,9 +3,7 @@ Files are made up of multiple [YAML and Markdown files](https://learn-the-web.al
 1. The first section of any file contains metadata about the post/author/entity the file describes.
 2. Any section that follows may either contain YAML syntax, with custom data (such as review information) alongside section content in a `review`, `content` or `body` property, or markdown formatted content or a plain string.
 
-#### Post files
-
-Post files should contain at least two sections: metadata, and at least one content section.
+All content files, including reviews, should contain at least two sections: metadata, and at least one content section.
 
 ### Review file format
 
