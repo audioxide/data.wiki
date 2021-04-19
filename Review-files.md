@@ -7,31 +7,7 @@ Files are made up of multiple [YAML and Markdown files](https://learn-the-web.al
 
 Post files should contain at least two sections: metadata, and at least one content section.
 
-##### Filename inference
-
-The filename of a post file can also contain data about the post. This makes for a handy shorthand method of adding and editing data.
-
-Post filenames should be formatted as `[date]-[post type]-[slug].md` and these values will be used if no other value is specified in the post metadata section. The post title will also be inferred from the slug if one is not specified, by replacing hyphens with spaces and converting the string to sentence case.
-
-The date should be formatted as `YYYYMMDD`.
-
-To override any of the data in these values, specify `created` and/or `modified` dates, `type`, `slug` and `title` in the post metadata section of the file.
-
-###### Example
-
-Where post filename = `20200422-reviews-eob-earth.md`
-
-The following post metadata will be inferred:
-
-```
-created: 2020-04-22T00:00:00Z   # Wednesday 22nd April 2020
-modified: 2020-04-22T00:00:00Z   # Wednesday 22nd April 2020
-type: reviews
-slug: eob-earth
-title: Eob earth
-```
-
-### Review file example (annotated)
+### Review file format
 
 ```yaml
 ---
@@ -136,4 +112,28 @@ score:
 Note also that Markdown allows for HTML tags to be used within it, allowing for more involved styling
 to be used in content
 
+```
+
+### Filename inference
+
+The filename of a post file can also contain data about the post. This makes for a handy shorthand method of adding and editing data.
+
+Post filenames should be formatted as `[date]-[post type]-[slug].md` and these values will be used if no other value is specified in the post metadata section. The post title will also be inferred from the slug if one is not specified, by replacing hyphens with spaces and converting the string to sentence case.
+
+The date should be formatted as `YYYYMMDD`.
+
+To override any of the data in these values, specify `created` and/or `modified` dates, `type`, `slug` and `title` in the post metadata section of the file.
+
+##### Example
+
+Where post filename = `20200422-reviews-eob-earth.md`
+
+The following post metadata will be inferred:
+
+```
+created: 2020-04-22T00:00:00Z   # Wednesday 22nd April 2020
+modified: 2020-04-22T00:00:00Z   # Wednesday 22nd April 2020
+type: reviews
+slug: eob-earth
+title: Eob earth
 ```
