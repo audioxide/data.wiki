@@ -129,9 +129,11 @@ Where post filename = `20200422-reviews-eob-earth.md`
 The following post metadata will be inferred:
 
 ```
-created: 2020-04-22T00:00:00Z   # Wednesday 22nd April 2020
-modified: 2020-04-22T00:00:00Z   # Wednesday 22nd April 2020
+created: 2020-04-22T00:00:00Z         # Wednesday 22nd April 2020
+modified: 2020-04-22T00:00:00Z        # Wednesday 22nd April 2020
 type: reviews
 slug: eob-earth
 title: Eob earth
 ```
+
+This feature will likely be phased out as file names were partially due to the migration from WordPress. All reviews have the above metadata inside so we're free to to change file naming conventions without causing too many headaches. 
