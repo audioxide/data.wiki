@@ -1,6 +1,6 @@
 Article files are far simpler than review files, though still have enough of their own quirks need documentation. 
 
-```
+```yaml
 ---
 created: 2021-02-15T12:00:00.000Z
 modified: 2021-02-15T12:00:00.000Z
