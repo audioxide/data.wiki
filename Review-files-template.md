@@ -1,4 +1,4 @@
-This is an unannotated 'empty' review file to save time on making new reviews.
+This is an unannotated 'empty' review file to save time on making new reviews. For details on how to format reviews correctly see the [Review files](https://github.com/audioxide/data/wiki/Review-files) documentation.
 
 ```yaml
 ---
