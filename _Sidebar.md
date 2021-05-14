@@ -18,3 +18,4 @@
 **Articles**
 
 - [Article files](https://github.com/audioxide/data/wiki/Article-files)
+- [Article format (for authors)](https://github.com/audioxide/data/wiki/Article-format)
