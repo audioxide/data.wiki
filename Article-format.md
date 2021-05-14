@@ -19,8 +19,8 @@ Yet more article copy.
 
 ---
 
-**List of tags**
+**List of [tags](https://github.com/audioxide/data/wiki/Tagging)**
 
-- rock
-- post rock
-- mogwai
+- `rock`
+- `post rock`
+- `mogwai`
