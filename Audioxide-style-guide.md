@@ -2,7 +2,7 @@
 It’s the ’90s, not the 90’s, so help me god. 
 
 ### Album names
-Albums (as well as films, games, and books) are written in italics e.g. The B-sides of **_In Rainbows_** are better than most band’s A-sides.
+Albums (as well as films, games, and books) are written in italics. For example, the B-sides of **_In Rainbows_** are better than most band’s A-sides.
 
 ### Headings
 Article titles, headings, and subheadings are in sentence case, which means the first letter is capitalised and nothing else, unless it’s a proper verb, album name, etc.
