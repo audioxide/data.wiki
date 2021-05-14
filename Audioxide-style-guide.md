@@ -5,7 +5,7 @@ It’s the ’90s, not the 90’s, so help me god.
 Albums (as well as films, games, and books) are written in italics e.g. The B-sides of **_In Rainbows_** are better than most band’s A-sides.
 
 ### Headings
-Article titles, headings, and subheadings are in lowercase, which means the first letter is capitalised and nothing else, unless it’s a proper verb, album name, etc.
+Article titles, headings, and subheadings are in sentence case, which means the first letter is capitalised and nothing else, unless it’s a proper verb, album name, etc.
 
 Titles do not always have formatting, so instead of italics album names and the like should be wrapped in single quotation marks.
 
