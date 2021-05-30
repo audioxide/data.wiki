@@ -44,7 +44,7 @@ artistLink: https://www.artistwebsite.com/shop/
 
 ---
 
-author: andre-dack                                                                              
+author: andre-dack
 
 review: >-
  Lorum ipsum dolor
