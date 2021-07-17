@@ -16,10 +16,10 @@ artworkCreditSource: https://www.source.com/page/
 artist: Some Artist
 album: Some Album
 essentialtracks:                                             
-  - Vampires                                                 
-  - Feel for You
+  - Acme Track
+  - Acme Track
 favouritetracks:                                            
-  - So Good
+  - Acme Track
 totalscore:                                                  
   given: 22                                                  
   possible: 30
@@ -30,7 +30,7 @@ colours:
   - "#fefdf9"
 pullquote: Lorem ipsum dolor                                 
 summary: Lorem ipsum dolor                                   
-week: 267                                                    
+week: 267
 blurb: Lorem ipsum dolor                                    
 artistMBID: 00000000-0000-0000                               
 artistMBID:                                                  
