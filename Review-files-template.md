@@ -41,6 +41,7 @@ albumMBID:
   - 00000000-0000-0000
   - 00000000-0000-0000
 artistLink: https://www.artistwebsite.com/shop/
+reviewType: newRelease OR retrospective OR gag
 
 ---
 
